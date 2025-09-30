@@ -1,5 +1,6 @@
 /**
- * Copyright (c) 2016-2019 人人开源 All rights reserved.
+ * Portions Copyright (c) 2016-2019 人人开源 All rights reserved.
+ * Portions Copyright (c) 2016-2017 evangel_z. All rights reserved.
  *
  * https://www.renren.io
  *
